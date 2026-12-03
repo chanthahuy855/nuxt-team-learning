@@ -12,6 +12,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   ui: {
+    fonts: false,
     eslint: {
       rules: {
         'no-unknown-classes': 'error',
@@ -27,6 +28,8 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2026-06-30',
 
+  telemetry: false,
+
   eslint: {
     config: {
       stylistic: {
@@ -34,5 +37,11 @@ export default defineNuxtConfig({
         braceStyle: '1tbs'
       }
     }
+  },
+
+  icon: {
+    provider: 'server',
+    serverBundle: 'local',
+    fallbackToApi: false
   }
 })

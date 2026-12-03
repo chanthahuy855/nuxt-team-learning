@@ -2,8 +2,6 @@
 @import "@nuxt/ui";
 
 @theme static {
-  --font-sans: 'Public Sans', sans-serif;
-
   --color-green-50: #EFFDF5;
   --color-green-100: #D9FBE8;
   --color-green-200: #B3F5D1;
@@ -15,4 +13,19 @@
   --color-green-800: #016538;
   --color-green-900: #0A5331;
   --color-green-950: #052E16;
+}
+
+@theme static {
+  --color-employee-border: #d4e0e2;
+  --color-employee-link: #005c4a;
+  --color-employee-mint: #e3f3ed;
+  --color-employee-muted: #50666c;
+  --color-employee-table: #f0f5f5;
+  --color-employee-canvas: #f4f7f7;
+  --color-employee-ink: #14292f;
+  --color-employee-nav: #102c32;
+  --color-employee-brand: #c7f287;
+  --color-employee-nav-muted: #c9dadc;
+  --color-employee-nav-active: #26454b;
+  --color-employee-button: #edf3f3;
 }
