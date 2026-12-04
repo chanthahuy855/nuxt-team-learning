@@ -1,24 +1,5 @@
+import type { Employee, EmployeeInput } from "../../shared/types/employee";
 //1
-// Define the structure of an employee
-export interface Employee {
-  id: string;
-  firstName: string;
-  lastName: string;
-  email: string;
-  department: string;
-  position: string;
-  createdAt: string;
-}
-
-// defines the fields needed when creating an employee
-export interface EmployeeInput {
-  firstName: string;
-  lastName: string;
-  email: string;
-  department: string;
-  position: string;
-}
-
 // Store Temporary in-memory employee sample data
 let employees: Employee[] = [
   {
@@ -46,6 +27,32 @@ let employees: Employee[] = [
     email: "elodie@example.com",
     department: "PRE",
     position: "Officer, System Engineering",
+    createdAt: new Date().toISOString()
+  },
+   {
+    id: "EMP004",
+    firstName: "Sothavy",
+    lastName: "Nhim",
+    email: "sothavy@example.com",
+    department: "PRE",
+    position: "Officer, System Engineering",
+    createdAt: new Date().toISOString()
+  },
+   {
+    id: "EMP005",
+    firstName: "Sreypao",
+    lastName: "Un",
+    email: "sreypao@example.com",
+    department: "PRE",
+    position: "Senior Officer, Process Revamp",
+    createdAt: new Date().toISOString()
+  }, {
+    id: "EMP006",
+    firstName: "Pheakdey",
+    lastName: "Khou",
+    email: "pheakdey@example.com",
+    department: "PRE",
+    position: "Senior Officer, UX/UI Designer",
     createdAt: new Date().toISOString()
   }
 ];

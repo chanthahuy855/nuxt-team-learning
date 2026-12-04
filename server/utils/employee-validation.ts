@@ -1,5 +1,5 @@
 //4
-import type { EmployeeInput } from "./employees";
+import type { EmployeeInput } from "../../shared/types/employee";
 
 export function validateEmployee(body: unknown): EmployeeInput {
   // Check that the request body is an object
